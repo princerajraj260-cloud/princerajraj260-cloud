@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banners/official-bharti-banner.svg" width="100%" alt="Official Bharti banner"/>
+<img src="assets/banners/file_0000000008d88211aef1a9d38a7858e7.png" width="100%" alt="Official Bharti banner"/>
 
 # 👑 Official_bharti
 
