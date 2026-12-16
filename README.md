@@ -18,11 +18,11 @@
 
 ## 👋 About Me
 
-Hello! I'm **Prince Bharti**, a self-taught developer and technology enthusiast from Bihar, India. I enjoy exploring Android apps, AI tools and app-building platforms while learning to turn ideas into useful digital products.
+Hello! I'm **Prince Raj**, a self-taught developer and technology enthusiast from Bihar, India. I enjoy exploring Android apps, AI tools and app-building platforms while learning to turn ideas into useful digital products.
 
 | Profile | Details |
 |---|---|
-| Name | Prince Bharti |
+| Name | Prince Raj |
 | GitHub username | `princerajraj260-cloud` |
 | Brand | Official_bharti |
 | Location | Bihar, India 🇮🇳 |
@@ -63,22 +63,46 @@ Hello! I'm **Prince Bharti**, a self-taught developer and technology enthusiast 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=princerajraj260-cloud&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </div>
 
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Official_bharti&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Official_bharti&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<br/>
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Official_bharti&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+</div>
+
 *Statistics use a third-party service and may occasionally be unavailable.*
 
 ## 🤝 Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/princerajraj260-cloud)
 
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Official_bharti)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princerajraj260@gmail.com)
+
+*Replace the email placeholder with the address you choose to publish.*
+
+**Let's build something amazing together! ❤️**
+
+</div>
+
 ---
 
 <div align="center">
 
+### ⚡ MY MOTTO
+
 <img src="assets/animations/coding-animation.gif" width="85%" alt="Coding animation"/>
 
-**Code • Build • Innovate • Grow**
+**Dream Big • Learn Always • Achieve More**
 
-जय श्री राम 🙏
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:312e81,100:0891b2&height=120&section=footer" width="100%" alt="Neon footer"/>
+
+**Made with ❤️ by Official_bharti **
 
 <img src="assets/banners/footer-banner.svg" width="100%" alt="Official Bharti footer"/>
+
+### जय श्री राम 🙏
 
 </div>
