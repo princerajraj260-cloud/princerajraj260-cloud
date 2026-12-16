@@ -18,6 +18,10 @@
 
 ## 👋 About Me
 
+
+<img src="assets/banners/official-bharti-banner.svg" width="100%" alt="Official Bharti banner"/>
+
+
 Hello! I'm **Prince Raj**, a self-taught developer and technology enthusiast from Bihar, India. I enjoy exploring Android apps, AI tools and app-building platforms while learning to turn ideas into useful digital products.
 
 | Profile | Details |
