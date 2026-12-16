@@ -60,6 +60,12 @@ Hello! I'm **Prince Raj**, a self-taught developer and technology enthusiast fro
 
 <div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=princerajraj260-cloud&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+
+<img src="assets/animations/coding-animation.gif" width="85%" alt="Coding animation"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:312e81,100:0891b2&height=120&section=footer" width="100%" alt="Neon footer"/>
+
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=princerajraj260-cloud&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </div>
 
@@ -93,16 +99,18 @@ Hello! I'm **Prince Raj**, a self-taught developer and technology enthusiast fro
 
 ### ⚡ MY MOTTO
 
-<img src="assets/animations/coding-animation.gif" width="85%" alt="Coding animation"/>
-
 **Dream Big • Learn Always • Achieve More**
+
+
+<img src="assets/animations/coding-animation.gif" width="85%" alt="Coding animation"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:312e81,100:0891b2&height=120&section=footer" width="100%" alt="Neon footer"/>
 
-**Made with ❤️ by Official_bharti **
 
 <img src="assets/banners/footer-banner.svg" width="100%" alt="Official Bharti footer"/>
 
 ### जय श्री राम 🙏
+
+**Made ❤️ by Official_bharti **
 
 </div>
