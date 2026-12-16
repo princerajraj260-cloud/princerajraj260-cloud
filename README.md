@@ -1,134 +1,102 @@
 <div align="center">
 
-<img src="assets/official-bharti-banner.svg" width="100%" alt="Official Bharti neon developer banner"/>
+<img src="assets/official-bharti-banner.svg" width="100%" alt="Official Bharti — Dream, Code, Build, Innovate"/>
 
-**ANDROID APPS • AI EXPLORATION • DIGITAL PRODUCT BUILDING**
+<a href="https://github.com/Official_bharti"><img src="https://img.shields.io/badge/GitHub-Official__bharti-111827?style=for-the-badge&logo=github" alt="GitHub profile"/></a>
+<img src="https://komarev.com/ghpvc/?username=Official_bharti&style=for-the-badge&color=7c3aed" alt="Profile views"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Official__bharti-111827?style=for-the-badge&logo=github)](https://github.com/Official_bharti)
-[![Profile Views](https://komarev.com/ghpvc/?username=Official_bharti&style=for-the-badge&color=7c3aed)](https://github.com/Official_bharti)
+<strong>✨ Passionate Developer • Tech Enthusiast • Lifelong Learner</strong><br/>
+<em>Keep Learning... Keep Building... Keep Growing... 🚀</em>
 
 </div>
+
+---
 
 <table>
 <tr>
-<td width="27%" valign="top">
+<td width="24%" valign="top">
 
 <div align="center">
-
-<img src="https://github.com/Official_bharti.png" width="175" alt="Official Bharti profile avatar"/>
-
-# Official_bharti
-
-### Prince Bharti
-
-**Android Developer | AI Enthusiast | Tech Explorer**
-
-📍 Bihar, India 🇮🇳
-
-[![GitHub](https://img.shields.io/badge/Visit_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Official_bharti)
-
+<img src="https://github.com/Official_bharti.png" width="150" alt="Official Bharti GitHub avatar"/>
+<h2>Official_bharti</h2>
+<h3>Prince Bharti</h3>
+<p>📍 Bihar, India 🇮🇳</p>
+<a href="https://github.com/Official_bharti"><img src="https://img.shields.io/badge/Visit-Profile-181717?style=flat&logo=github" alt="Visit GitHub profile"/></a>
 </div>
 
-### 👑 About
+<h3>PROFILE</h3>
+<ul>
+<li>👨‍💻 Self-taught developer</li>
+<li>📱 Android app enthusiast</li>
+<li>🤖 AI tools explorer</li>
+<li>🧩 App-building platforms</li>
+<li>🌱 Always learning</li>
+</ul>
 
-Passionate about technology, learning new tools, exploring Android applications and turning creative ideas into useful digital products.
-
-### 🏆 Achievements
-
-- Keep learning and building.
-- Explore open-source projects.
-- Improve through personal projects.
-
-### 🔗 Quick Links
-
-- [Repositories](https://github.com/Official_bharti?tab=repositories)
-- [Projects](https://github.com/Official_bharti?tab=projects)
-- [Stars](https://github.com/Official_bharti?tab=stars)
-
-### 💬 Motto
-
-> Keep Coding, Keep Learning, Keep Growing... ✨
+<h3>QUICK LINKS</h3>
+<ul>
+<li><a href="https://github.com/Official_bharti?tab=repositories">Repositories</a></li>
+<li><a href="https://github.com/Official_bharti?tab=projects">Projects</a></li>
+<li><a href="https://github.com/Official_bharti?tab=stars">Stars</a></li>
+</ul>
 
 </td>
-<td width="73%" valign="top">
+<td width="53%" valign="top">
 
-## 👋 About Me
+<h2>👑 Welcome to my GitHub Profile!</h2>
+<h3>Explore · Collaborate · Innovate</h3>
 
-Hello! I'm **Prince Bharti (Official_bharti)**, a self-taught developer and technology enthusiast from **Bihar, India**. I enjoy building and exploring Android app projects, experimenting with AI tools and creating useful technology solutions.
+<p>I'm <strong>Prince Bharti</strong>, a self-taught developer and technology enthusiast from <strong>Bihar, India</strong>. I enjoy exploring modern technologies, experimenting with AI tools, building Android app projects and turning ideas into useful digital products.</p>
 
-| | |
-|:--|:--|
-| 🧑 Name | Prince Bharti |
-| 📍 Location | Bihar, India 🇮🇳 |
-| 🎓 Education | College / University — Computer Science / IT |
-| 💻 Experience | Self-taught / Personal Projects |
-| 🎯 Goal | Grow as a professional developer |
-| 🌱 Current focus | Learning, experimenting and building |
+<h3>🚀 About Me</h3>
+<table>
+<tr><td><strong>Name</strong></td><td>Prince Bharti</td></tr>
+<tr><td><strong>GitHub</strong></td><td><code>Official_bharti</code></td></tr>
+<tr><td><strong>Location</strong></td><td>Bihar, India 🇮🇳</td></tr>
+<tr><td><strong>Education</strong></td><td>College / University — Computer Science / IT (profile information)</td></tr>
+<tr><td><strong>Experience</strong></td><td>Self-taught / Personal Projects</td></tr>
+<tr><td><strong>Interests</strong></td><td>Android apps, AI tools, app building</td></tr>
+<tr><td><strong>Goal</strong></td><td>Grow as a professional developer</td></tr>
+</table>
 
-### ✅ Areas I Explore
-
-- 📱 Android Applications
-- 🤖 AI Tools & Automation
-- 🧩 App-Building Platforms
-- 🌐 Web & App Development Concepts
-- 🐙 GitHub and Open-Source Workflows
-
-### 🧰 Skills & Tools
-
-<p align="left">
-<img src="https://img.shields.io/badge/Android_Apps-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android apps"/>
-<img src="https://img.shields.io/badge/AI_Tools-7C3AED?style=for-the-badge" alt="AI tools"/>
+<h3>🧰 Skills &amp; Tools</h3>
+<p>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android"/>
+<img src="https://img.shields.io/badge/AI_Tools-6D28D9?style=for-the-badge" alt="AI tools"/>
 <img src="https://img.shields.io/badge/App_Builders-2563EB?style=for-the-badge" alt="App builders"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=gnubash" alt="Termux"/>
 </p>
 
-### 🚀 Featured Projects
-
+<h3>🚀 My Projects</h3>
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🩸 BloodLink
-
-Blood donation coordination and chain-of-custody platform concept.
-
-**Stage:** Concept / product development
-
-</td>
-<td width="50%" valign="top">
-
-### ☕ BeanPilot
-
-Premium cafe and kitchen management platform concept.
-
-**Stage:** Concept / product development
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧾 Invoice Generator
-
-Invoice-generation software idea focused on creating professional invoices.
-
-**Stage:** Planning / feature design
-
-</td>
-<td width="50%" valign="top">
-
-### 📱 Fusion Server
-
-Existing Android application APK project.
-
-**Stage:** Existing APK; source recovery and backend work remain separate tasks.
-
-</td>
-</tr>
+<tr><th>Project</th><th>Description</th><th>Stage</th></tr>
+<tr><td><strong>Fusion Server</strong></td><td>Existing Android APK project; source recovery and backend work are areas being explored.</td><td>Existing APK</td></tr>
+<tr><td><strong>BloodLink</strong></td><td>Blood donation coordination and chain-of-custody platform concept.</td><td>Concept / development</td></tr>
+<tr><td><strong>BeanPilot</strong></td><td>Cafe and kitchen management platform concept.</td><td>Concept / development</td></tr>
+<tr><td><strong>NEXORA Studio</strong></td><td>All-in-one multi-tool dashboard concept.</td><td>Concept</td></tr>
 </table>
 
-[**View all repositories →**](https://github.com/Official_bharti?tab=repositories)
+<div align="center"><strong>Together, let's build something amazing! 🙏</strong></div>
+
+</td>
+<td width="23%" valign="top">
+
+<h2>📊 GitHub Stats</h2>
+<img src="https://github-readme-stats.vercel.app/api?username=Official_bharti&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" width="100%" alt="GitHub statistics"/>
+
+<h2>💻 Languages</h2>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Official_bharti&layout=compact&theme=tokyonight&hide_border=true" width="100%" alt="Most used languages"/>
+
+<h2>🤝 Connect With Me</h2>
+<p><a href="https://github.com/Official_bharti"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile"/></a></p>
+<p><a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email contact"/></a></p>
+<p><em>Replace the email link with an address you want to publish.</em></p>
+
+<h2>⚡ My Motto</h2>
+<blockquote>
+<strong>Dream Big,<br/>Code Hard,<br/>Achieve More.</strong>
+</blockquote>
 
 </td>
 </tr>
@@ -136,42 +104,10 @@ Existing Android application APK project.
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Official_bharti&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Official_bharti&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-<br/>
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Official_bharti&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
-</div>
-
-*Statistics and language cards are generated from public GitHub activity. They may be empty until repositories contain code and activity.*
-
-## 🤝 Connect With Me
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Official_bharti)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
-
-*Replace the email placeholder with the address you choose to publish.*
-
-**Let's build something amazing together! ❤️**
-
-</div>
-
----
-
-<div align="center">
-
-### ⚡ MY MOTTO
-
-**Dream Big • Learn Always • Achieve More**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:312e81,100:0891b2&height=120&section=footer" width="100%" alt="Neon footer"/>
-
-**Made with ❤️ by Official_bharti**
-
-### जय श्री राम 🙏
+<h3>🌌 CODE TODAY... LEAD TOMORROW...</h3>
+<strong>DREAM BIG • BUILD SMART • KEEP GROWING</strong><br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:312e81,100:0891b2&height=110&section=footer" width="100%" alt="Neon footer"/>
 
 </div>
