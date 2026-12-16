@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Footer banner">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050816"/><stop offset=".55" stop-color="#10152c"/><stop offset="1" stop-color="#170a2e"/></linearGradient>
+<linearGradient id="neon"><stop stop-color="#28d7ff"/><stop offset=".52" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+</defs>
+<rect width="100%" height="100%" rx="24" fill="url(#bg)"/>
+<path d="M0 320 Q300 180 600 300 T1200 220" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".5"/>
+
+<text x="600" y="125" text-anchor="middle" fill="#fff" font-size="34" font-weight="bold" font-family="Arial">MADE WITH LOVE BY OFFICIAL_BHARTI</text>
+<path d="M130 180H1070" stroke="url(#neon)" stroke-width="5" stroke-linecap="round"/>
+<text x="600" y="245" text-anchor="middle" fill="#facc15" font-size="34" font-weight="bold" font-family="Arial">JAI SHREE RAM</text></svg>
